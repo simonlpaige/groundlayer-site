@@ -1,0 +1,55 @@
+:root { --ink:#17231e; --paper:#faf9f5; --line:#b6b8af; --soft:#e9ede5; --accent:#1e4934 }
+* { box-sizing:border-box }
+body { margin:0; background:var(--paper); color:var(--ink); font:1.06rem/1.55 Arial,sans-serif }
+h1,h2,h3,p { margin:0 }
+h1,h2,h3 { font-family:Georgia,serif; font-weight:400; letter-spacing:-.045em; line-height:1.04 }
+h1 { font-size:clamp(2.6rem,5.3vw,5.1rem); text-wrap:balance }
+h2 { font-size:clamp(2rem,3.2vw,3rem) }
+h3 { font-size:1.8rem }
+a { color:inherit; text-underline-offset:.25em }
+a:hover { text-decoration-thickness:2px }
+:focus-visible { outline:3px solid #9f4d16; outline-offset:4px }
+.skip { position:absolute; top:-8rem; left:1rem; padding:.7rem; background:white }
+.skip:focus { top:1rem }
+.wrap { width:min(89%,1160px); margin:auto }
+header,nav,.actions,footer { display:flex; flex-wrap:wrap; align-items:center; gap:1rem 1.6rem }
+header { justify-content:space-between; padding:1.25rem 0; border-bottom:1px solid }
+header a { text-decoration:none }
+nav a:hover,nav a:last-child { text-decoration:underline }
+.brand { display:flex; align-items:center; gap:.5em; font:bold 1.55rem/1 Arial,sans-serif; letter-spacing:-.055em }
+.brand::before { content:""; width:1.25em; height:.77em; border-block:4px solid; background:linear-gradient(currentColor,currentColor) center/100% 4px no-repeat; transform:skewX(-28deg) }
+.hero,.two { display:grid; align-items:center; grid-template-columns:1fr 1fr; gap:5% }
+.hero { padding-block:clamp(3rem,6vw,6rem) }
+.hero img { width:100%; height:auto }
+.label { display:block; font:bold .77rem/1.4 'Courier New',monospace; text-transform:uppercase; letter-spacing:.11em; margin-bottom:1rem }
+.lead { margin:1.25rem 0 1.65rem; max-width:46ch; font-size:1.16rem }
+.button { display:inline-block; background:var(--accent); border:1px solid var(--accent); color:#fff; font:600 1rem/1.4 Arial,sans-serif; padding:.87em 1.1em; cursor:pointer; text-decoration:none }
+.button:hover { background:var(--ink); text-decoration:underline }
+.button:disabled { opacity:.6; cursor:wait }
+.services { border-top:1px solid; padding:2.2rem 0 4rem }
+.directory { display:grid; grid-template-columns:repeat(3,1fr); margin-top:2.2rem; gap:2.4rem }
+article { display:flex; flex-direction:column; gap:.9rem; border-top:1px solid var(--line); padding:1.3rem 0 }
+article a { margin-top:auto; font-weight:600; font-size:1rem }
+footer { padding:1.75em 0; border-top:1px solid; font-size:.95rem }
+footer span { margin-right:auto }
+.two { align-items:start; gap:7%; padding:4rem 0 }
+.two h1 { font-size:clamp(2.6rem,4vw,4rem) }
+form { padding:clamp(1rem,3vw,2rem); background:var(--soft) }
+label { display:block; font-size:1rem; font-weight:bold; margin-bottom:1rem }
+input,textarea,select { display:block; width:100%; margin-top:.35rem; border:1px solid #707770; background:white; color:var(--ink); font:400 1rem/1.4 Arial,sans-serif; padding:.75rem; border-radius:0 }
+textarea { min-height:7em; resize:vertical }
+small { display:block; margin-top:1em }
+#status:not(:empty) { padding:1rem; margin-top:1em; background:var(--soft); border-left:4px solid var(--accent) }
+[hidden] { display:none }
+@media(max-width:820px){
+  header { gap:1.1rem; align-items:start; flex-direction:column }
+  nav { gap:.55rem 1rem; font-size:.96rem }
+  .hero,.two,.directory { grid-template-columns:1fr; gap:1.6rem }
+  .hero img { max-width:465px; margin:auto }
+  .two { padding:2.2rem 0 }
+  .actions,footer { gap:1rem }
+  .directory { gap:.5rem }
+  footer span { width:100% }
+}
+figcaption { font-size:.9rem; text-align:center; margin-top:.6em }
+figure { margin:0 }

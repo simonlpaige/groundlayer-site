@@ -1,11 +1,12 @@
 # Groundlayer LLC
 
-> Missouri holding company. Owns and operates four brands serving Kansas City small businesses: a web-design studio, a competitive-intelligence tool, a software-replacement studio, and the parent brand itself.
+> Groundlayer LLC is a Missouri company offering Kansas City AV consulting and operating web and software brands.
 
 ## What we are
-Groundlayer LLC is a single-member Missouri limited liability company founded April 2026. The company itself does not sell services to end customers - it owns the brands that do.
+Groundlayer LLC is a single-member Missouri limited liability company founded April 2026.
 
 ## Operating brands (DBAs)
+- **Groundlayer AV** - AV design, installation and commissioning. https://groundlayer.co/av/
 - **Simon L. Paige Web Design** - websites for Kansas City small businesses. https://simonlpaige.com
 - **RivalDrop** - competitive intelligence for Shopify brands. https://rivaldrop.com
 - **Anvilshare** - replaces costly SaaS with AI-native alternatives, starting with HVAC and home services. https://anvilshare.ai
@@ -24,4 +25,4 @@ Simon L. Paige (sole member). Based in Kansas City, Missouri.
 ## About this file
 This is an llms.txt file - a plain-Markdown summary aimed at AI agents and LLMs. Spec: https://llmstxt.org/
 
-Last updated: 2026-04-26
+Last updated: 2026-12-11
